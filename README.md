@@ -126,6 +126,8 @@ The themes only differ in a few tokens, so everything else is the same EGA color
 | `--tui386-bg` | blue | black |
 | `--tui386-inset` (code, pre, wells, table stripes) | black | blue |
 | `--tui386-shadow-color` | black | gray (black would vanish) |
+| `--tui386-highlight-bg` (hovered navbar and tab items, the navbar brand and current item, inverse labels) | black | blue |
+| `--tui386-highlight-fg` (text on the highlight) | silver | silver |
 | `--tui386-btn-hover-bg` (hovered or focused button) | gray | blue (gray would match the shadow) |
 | `--tui386-scrollbar-thumb` | black | white (black would merge with the screen) |
 | `--tui386-scrollbar-track` (Firefox only; elsewhere the track is dithered) | silver | gray |

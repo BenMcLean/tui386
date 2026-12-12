@@ -54,6 +54,8 @@
 	--tui386-fg: var(--tui386-silver);          /* body text */
 	--tui386-inset: var(--tui386-black);        /* code, pre, wells, table stripes */
 	--tui386-shadow-color: var(--tui386-black);
+	--tui386-highlight-bg: var(--tui386-black); /* hovered items, the navbar brand and current item */
+	--tui386-highlight-fg: var(--tui386-silver);
 	--tui386-btn-hover-bg: var(--tui386-gray); /* a hovered or focused button's face */
 	--tui386-scrollbar-thumb: var(--tui386-black);
 	--tui386-scrollbar-track: var(--tui386-silver); /* Firefox, which can't be dithered */
@@ -71,13 +73,15 @@
  * (tui386 and tui386-dark are the same two screens under daisyUI's theme names.)
  * A black shadow would vanish on black, so it turns gray, and hovered buttons turn
  * blue so that their faces don't merge with it. A black scroll bar thumb would
- * merge with the screen beside it, so it turns white.
+ * merge with the screen beside it, so it turns white. Highlights on the navbar
+ * and tabs turn from black to blue; menus keep their black on both screens, as in DOS.
  */
 @media (prefers-color-scheme: dark) {
 	:root:not([data-theme="light"], [data-theme="tui386"]) {
 		--tui386-bg: var(--tui386-black);
 		--tui386-inset: var(--tui386-blue);
 		--tui386-shadow-color: var(--tui386-gray);
+		--tui386-highlight-bg: var(--tui386-blue);
 		--tui386-btn-hover-bg: var(--tui386-blue);
 		--tui386-scrollbar-thumb: var(--tui386-white);
 		--tui386-scrollbar-track: var(--tui386-gray);
@@ -87,6 +91,7 @@
 	--tui386-bg: var(--tui386-black);
 	--tui386-inset: var(--tui386-blue);
 	--tui386-shadow-color: var(--tui386-gray);
+	--tui386-highlight-bg: var(--tui386-blue);
 	--tui386-btn-hover-bg: var(--tui386-blue);
 	--tui386-scrollbar-thumb: var(--tui386-white);
 	--tui386-scrollbar-track: var(--tui386-gray);

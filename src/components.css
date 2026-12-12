@@ -604,7 +604,7 @@
 	.tui386-navbar-brand {
 		padding: 0 8px;
 		margin-right: 8px;
-		background: var(--tui386-black);
+		background: var(--tui386-highlight-bg);
 		color: var(--tui386-white);
 	}
 	.tui386-navbar a,
@@ -624,21 +624,31 @@
 	.tui386-nav-link::first-letter {
 		color: var(--tui386-red);
 	}
+	/* The brand and the current item are always highlighted, and take the other
+		 screen's color under the pointer or keyboard focus */
+	.tui386-navbar a.active,
+	.tui386-nav-link.active,
+	.tui386-navbar a.tui386-navbar-brand {
+		background: var(--tui386-highlight-bg);
+		color: var(--tui386-white);
+	}
 	.tui386-navbar a:hover,
 	.tui386-navbar a:focus-visible,
 	.tui386-nav-link:hover,
 	.tui386-nav-link:focus-visible {
-		background: var(--tui386-black);
-		color: var(--tui386-silver);
+		background: var(--tui386-highlight-bg);
+		color: var(--tui386-highlight-fg);
 	}
-	.tui386-navbar a.active,
-	.tui386-nav-link.active {
-		background: var(--tui386-blue);
+	.tui386-navbar a.active:hover,
+	.tui386-navbar a.active:focus-visible,
+	.tui386-nav-link.active:hover,
+	.tui386-nav-link.active:focus-visible,
+	.tui386-navbar a.tui386-navbar-brand:hover,
+	.tui386-navbar a.tui386-navbar-brand:focus-visible {
+		background: var(--tui386-bg);
 		color: var(--tui386-white);
 	}
-	.tui386-navbar a.tui386-navbar-brand { background: var(--tui386-black); color: var(--tui386-white); }
 	.tui386-navbar a.tui386-navbar-brand::first-letter { color: inherit; }
-	.tui386-navbar a.tui386-navbar-brand:hover { background: var(--tui386-white); color: var(--tui386-black); }
 
 	/* The screen is a whole number of columns (see body), which can leave a few pixels
 		 at the window's right edge. A bar placed directly in the page, or in its header,
@@ -663,15 +673,15 @@
 		color: var(--tui386-black);
 		text-decoration: none;
 	}
-	.tui386-tab:hover,
-	.tui386-tab:focus-visible {
-		background: var(--tui386-black);
-		color: var(--tui386-silver);
-	}
 	.tui386-tab.active,
 	[aria-selected="true"].tui386-tab {
 		background: var(--tui386-blue);
 		color: var(--tui386-white);
+	}
+	.tui386-tab:hover,
+	.tui386-tab:focus-visible {
+		background: var(--tui386-highlight-bg);
+		color: var(--tui386-highlight-fg);
 	}
 	.tui386-pill {
 		display: inline-block;
@@ -849,7 +859,7 @@
 	.tui386-label-info    { background: var(--tui386-bright-cyan); }
 	.tui386-label-warning { background: var(--tui386-yellow); }
 	.tui386-label-danger  { background: var(--tui386-bright-red); }
-	.tui386-label-inverse { background: var(--tui386-black); color: var(--tui386-silver); }
+	.tui386-label-inverse { background: var(--tui386-highlight-bg); color: var(--tui386-highlight-fg); }
 	.tui386-badge::before { content: "["; }
 	.tui386-badge::after  { content: "]"; }
 	.tui386-badge { color: var(--tui386-white); white-space: nowrap; }
